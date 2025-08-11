@@ -1,4 +1,4 @@
-# fhem-gardener
+# voxloop
 Device for FHEM to monitor the status of plants (in combination with a Xiaomi Mi plant sensor).
 
 It checks the moisture and conductivity levels reported by the sensors and send an email i
@@ -8,8 +8,8 @@ It also monitors the battery level of the sensor and sends an email if the batte
 # project status
 
 Do not install/update if build status is red!
-* [![Build Status](https://travis-ci.org/ChristianKuehnel/fhem-gardener.svg?branch=master)](https://travis-ci.org/ChristianKuehnel/fhem-gardener)
-* [![Coverage Status](https://coveralls.io/repos/github/ChristianKuehnel/fhem-gardener/badge.svg?branch=master)](https://coveralls.io/github/ChristianKuehnel/fhem-gardener?branch=master)
+* [![Build Status](https://travis-ci.org/ChristianKuehnel/voxloop.svg?branch=master)](https://travis-ci.org/ChristianKuehnel/voxloop)
+* [![Coverage Status](https://coveralls.io/repos/github/ChristianKuehnel/voxloop/badge.svg?branch=master)](https://coveralls.io/github/ChristianKuehnel/voxloop?branch=master)
 
 
 # Installation
@@ -40,7 +40,7 @@ List::Utils and have fewer dependencies, I'm happy to use those...
 ## Adding update site
 For an automatic installation and updates of this project run these commands in fhem:
 ```
-update add http://raw.githubusercontent.com/ChristianKuehnel/fhem-gardener/master/update/controls_gardener.txt
+update add http://raw.githubusercontent.com/ChristianKuehnel/voxloop/master/update/controls_gardener.txt
 update all
 ```
 Note: the URL must start http, not https.
