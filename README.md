@@ -1,4 +1,4 @@
-# exa
+# Michaell8age
 Device for FHEM to monitor the status of plants (in combination with a Xiaomi Mi plant sensor).
 
 It checks the moisture and conductivity levels reported by the sensors and send an email i
